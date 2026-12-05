@@ -25,7 +25,6 @@ Sometimes a class will depend on things it doesn't actually need.
 We will follow the same project throughout the entire journey.
 
 ## 🏫 Example Problem
-
 We will build a simple **College Course Management System** using basic OOP concepts.
 The system will have different types of courses, such as **Theory, Lab, and Project courses**. We will start with a simple inheritance-based design and gradually introduce new requirements.
 As the system grows, we will see where the design starts to break and use those problems to understand the **SOLID principles**.
