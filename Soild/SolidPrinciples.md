@@ -77,6 +77,7 @@ Our application supports different types of courses, such as:
 - Lab Courses
 - Project Courses
 We will initially create a simple implementation without following SRP.
+
 ### A. Before SRP — One Class Handles Everything
 **File: `course.py`**
 ```python
