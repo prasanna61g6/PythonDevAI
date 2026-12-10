@@ -4,29 +4,6 @@
 >
 > Understand the system, draw its design, and then start coding.
 
-## Contents
-
-1. Introduction to UML
-2. Types of UML Diagrams
-3. Use Case Diagram
-4. Class Diagram
-5. Interfaces, Abstract Classes and Enums
-6. Relationships in UML
-7. Multiplicity
-8. Object Diagram
-9. Sequence Diagram
-10. Activity Diagram
-11. State Machine Diagram
-12. Component Diagram
-13. Deployment Diagram
-14. UML to Database Design
-15. Real-World Example: Online Shopping System
-16. Important Interview Questions
-17. Practice Questions
-18. Summary
-
----
-
 ## 1. Introduction to UML
 
 ### What is UML?
